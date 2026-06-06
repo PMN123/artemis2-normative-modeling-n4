@@ -1,0 +1,287 @@
+{
+  "generated_utc": "2026-06-06T02:12:13.838637+00:00",
+  "inspiration4": {
+    "n_subjects": 4,
+    "n_timepoints": 7,
+    "n_features_total": 302,
+    "n_panels": 4,
+    "panels": {
+      "CMP": 19,
+      "Cardio-Eve": 9,
+      "Immune-Alamar": 203,
+      "Immune-Eve": 71
+    },
+    "acute_prior_df": 2.3341037331562973,
+    "acute_prior_scale": 0.07823448023691426,
+    "acute_significant_q010": 0,
+    "acute_top_features": [
+      {
+        "feature": "Immune-Eve | il_20",
+        "mean_log2_fold_change": -2.2114296145635968,
+        "q_moderated_BH": 0.5614971347296736,
+        "p_exact_signflip": 0.375
+      },
+      {
+        "feature": "Immune-Alamar | CCL5",
+        "mean_log2_fold_change": -1.4332046439621502,
+        "q_moderated_BH": 0.22273941575039416,
+        "p_exact_signflip": 0.125
+      },
+      {
+        "feature": "Immune-Alamar | S100A9",
+        "mean_log2_fold_change": -1.0161380477234996,
+        "q_moderated_BH": 0.22273941575039416,
+        "p_exact_signflip": 0.125
+      },
+      {
+        "feature": "Immune-Alamar | S100A12",
+        "mean_log2_fold_change": -0.9725608383590996,
+        "q_moderated_BH": 0.22273941575039416,
+        "p_exact_signflip": 0.125
+      },
+      {
+        "feature": "Immune-Eve | il_6",
+        "mean_log2_fold_change": 0.9502536789595333,
+        "q_moderated_BH": 0.2618142794167341,
+        "p_exact_signflip": 0.125
+      },
+      {
+        "feature": "Immune-Alamar | CXCL8",
+        "mean_log2_fold_change": -0.9196395383033877,
+        "q_moderated_BH": 0.3017470473739717,
+        "p_exact_signflip": 0.125
+      },
+      {
+        "feature": "Immune-Eve | rantes",
+        "mean_log2_fold_change": -0.7930669820321012,
+        "q_moderated_BH": 0.7257126703835155,
+        "p_exact_signflip": 0.75
+      },
+      {
+        "feature": "Immune-Eve | mcp_1",
+        "mean_log2_fold_change": 0.7695413752456055,
+        "q_moderated_BH": 0.3771047534259615,
+        "p_exact_signflip": 0.125
+      },
+      {
+        "feature": "Cardio-Eve | haptoglobin",
+        "mean_log2_fold_change": -0.7491753123843328,
+        "q_moderated_BH": 0.5448820201389198,
+        "p_exact_signflip": 0.25
+      }
+    ],
+    "signature_size": 26,
+    "signature_features": [
+      "Immune-Eve | il_20",
+      "Immune-Alamar | CCL5",
+      "Immune-Alamar | S100A9",
+      "Immune-Alamar | S100A12",
+      "Immune-Eve | il_6",
+      "Immune-Alamar | CXCL8",
+      "Immune-Eve | rantes",
+      "Immune-Eve | mcp_1",
+      "Cardio-Eve | haptoglobin",
+      "Immune-Alamar | CCL20",
+      "Immune-Alamar | FGF19",
+      "Immune-Alamar | LIF",
+      "Immune-Eve | il_13",
+      "Immune-Alamar | BDNF",
+      "Immune-Alamar | FGF2",
+      "Cardio-Eve | crp",
+      "Immune-Alamar | CCL1",
+      "Immune-Alamar | IL39",
+      "Immune-Alamar | IL16",
+      "Immune-Alamar | CXCL13",
+      "Immune-Alamar | CTF1",
+      "Immune-Eve | ip_10",
+      "Immune-Alamar | Inhibin A",
+      "Immune-Eve | ifn_\u03b12",
+      "Immune-Alamar | TNFSF4",
+      "Immune-Alamar | SCG2"
+    ],
+    "qc_drift_flagged_blocks": [],
+    "loso_top_k": 9,
+    "loso_n_fully_stable": 3,
+    "loso": [
+      {
+        "feature": "Immune-Eve | il_20",
+        "panel": "Immune-Eve",
+        "analyte": "il_20",
+        "full_mean_log2fc": -2.2114296145635968,
+        "loso_retained_in_topk": "3/4",
+        "loso_min_abs_log2fc": 0.09550023997220691,
+        "direction_stable": true
+      },
+      {
+        "feature": "Immune-Alamar | CCL5",
+        "panel": "Immune-Alamar",
+        "analyte": "CCL5",
+        "full_mean_log2fc": -1.4332046439621502,
+        "loso_retained_in_topk": "4/4",
+        "loso_min_abs_log2fc": 1.1468909412521668,
+        "direction_stable": true
+      },
+      {
+        "feature": "Immune-Alamar | S100A9",
+        "panel": "Immune-Alamar",
+        "analyte": "S100A9",
+        "full_mean_log2fc": -1.0161380477234996,
+        "loso_retained_in_topk": "4/4",
+        "loso_min_abs_log2fc": 0.8556988585608991,
+        "direction_stable": true
+      },
+      {
+        "feature": "Immune-Alamar | S100A12",
+        "panel": "Immune-Alamar",
+        "analyte": "S100A12",
+        "full_mean_log2fc": -0.9725608383590996,
+        "loso_retained_in_topk": "4/4",
+        "loso_min_abs_log2fc": 0.8678001177668323,
+        "direction_stable": true
+      },
+      {
+        "feature": "Immune-Eve | il_6",
+        "panel": "Immune-Eve",
+        "analyte": "il_6",
+        "full_mean_log2fc": 0.9502536789595333,
+        "loso_retained_in_topk": "3/4",
+        "loso_min_abs_log2fc": 0.76395167973158,
+        "direction_stable": true
+      },
+      {
+        "feature": "Immune-Alamar | CXCL8",
+        "panel": "Immune-Alamar",
+        "analyte": "CXCL8",
+        "full_mean_log2fc": -0.9196395383033877,
+        "loso_retained_in_topk": "1/4",
+        "loso_min_abs_log2fc": 0.7638736033369836,
+        "direction_stable": true
+      },
+      {
+        "feature": "Immune-Eve | rantes",
+        "panel": "Immune-Eve",
+        "analyte": "rantes",
+        "full_mean_log2fc": -0.7930669820321012,
+        "loso_retained_in_topk": "3/4",
+        "loso_min_abs_log2fc": 0.5181814062716464,
+        "direction_stable": false
+      },
+      {
+        "feature": "Immune-Eve | mcp_1",
+        "panel": "Immune-Eve",
+        "analyte": "mcp_1",
+        "full_mean_log2fc": 0.7695413752456055,
+        "loso_retained_in_topk": "1/4",
+        "loso_min_abs_log2fc": 0.5251033835146858,
+        "direction_stable": true
+      },
+      {
+        "feature": "Cardio-Eve | haptoglobin",
+        "panel": "Cardio-Eve",
+        "analyte": "haptoglobin",
+        "full_mean_log2fc": -0.7491753123843328,
+        "loso_retained_in_topk": "3/4",
+        "loso_min_abs_log2fc": 0.16701381846664157,
+        "direction_stable": true
+      }
+    ],
+    "recovery": [
+      {
+        "subject": "C001",
+        "baseline_band_95": 0.298,
+        "acute_R+1_signature_log2fc": 0.8251529073960627,
+        "peak_timepoint": "R+1",
+        "peak_signature_log2fc": 0.8251529073960627,
+        "final_R+194_signature_log2fc": 0.3886705433177938,
+        "return_to_baseline_day": NaN,
+        "recovered_fraction_by_R+194": 0.5289714914241501,
+        "persistent_flag": true
+      },
+      {
+        "subject": "C002",
+        "baseline_band_95": 0.298,
+        "acute_R+1_signature_log2fc": 0.5783666641425604,
+        "peak_timepoint": "R+1",
+        "peak_signature_log2fc": 0.5783666641425604,
+        "final_R+194_signature_log2fc": 0.4253664458405064,
+        "return_to_baseline_day": 45.0,
+        "recovered_fraction_by_R+194": 0.2645384455704751,
+        "persistent_flag": true
+      },
+      {
+        "subject": "C003",
+        "baseline_band_95": 0.298,
+        "acute_R+1_signature_log2fc": 0.6660416123787984,
+        "peak_timepoint": "R+1",
+        "peak_signature_log2fc": 0.6660416123787984,
+        "final_R+194_signature_log2fc": 0.3835721269167954,
+        "return_to_baseline_day": 45.0,
+        "recovered_fraction_by_R+194": 0.424101858220465,
+        "persistent_flag": true
+      },
+      {
+        "subject": "C004",
+        "baseline_band_95": 0.298,
+        "acute_R+1_signature_log2fc": 0.9916003064285971,
+        "peak_timepoint": "R+1",
+        "peak_signature_log2fc": 0.9916003064285971,
+        "final_R+194_signature_log2fc": 0.3478914170372176,
+        "return_to_baseline_day": 45.0,
+        "recovered_fraction_by_R+194": 0.6491616483155368,
+        "persistent_flag": true
+      }
+    ]
+  },
+  "nhanes_reference_layer": {
+    "n_reference": 2774,
+    "n_crew_analogs": 4,
+    "n_outcomes_modeled": 14,
+    "mean_calibration_coverage": 0.9404285714285716,
+    "top_normative_deviations": [
+      {
+        "crew_id": "CrewAnalog-3",
+        "outcome": "lymphocyte_pct",
+        "normative_z": 1.9572882602682444,
+        "flag_2sd": false
+      },
+      {
+        "crew_id": "CrewAnalog-4",
+        "outcome": "hemoglobin",
+        "normative_z": -1.7251836048031661,
+        "flag_2sd": false
+      },
+      {
+        "crew_id": "CrewAnalog-2",
+        "outcome": "neutrophil_pct",
+        "normative_z": 1.687614377869947,
+        "flag_2sd": false
+      },
+      {
+        "crew_id": "CrewAnalog-2",
+        "outcome": "diastolic_bp",
+        "normative_z": -1.6707038576082183,
+        "flag_2sd": false
+      },
+      {
+        "crew_id": "CrewAnalog-2",
+        "outcome": "resting_pulse",
+        "normative_z": 1.6592232834330833,
+        "flag_2sd": false
+      },
+      {
+        "crew_id": "CrewAnalog-2",
+        "outcome": "nonwear_fraction_mean",
+        "normative_z": 1.6380704120730374,
+        "flag_2sd": false
+      }
+    ]
+  },
+  "figures": [
+    "i4_signature_recovery.png",
+    "i4_differential_volcano_Rplus1.png",
+    "i4_departure_by_panel.png",
+    "i4_latent_axis.png",
+    "nhanes_normative_z_heatmap.png",
+    "nhanes_calibration.png"
+  ]
+}

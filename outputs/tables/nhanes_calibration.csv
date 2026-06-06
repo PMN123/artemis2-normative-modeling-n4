@@ -1,0 +1,15 @@
+outcome,n_test,empirical_coverage_within_1.96sd
+systolic_bp,1387,0.942
+diastolic_bp,1386,0.944
+resting_pulse,1387,0.954
+bmi,1387,0.988
+wbc,1387,0.951
+lymphocyte_pct,1384,0.953
+neutrophil_pct,1383,0.959
+hemoglobin,1387,0.924
+platelet,1387,0.936
+sleep_hours,1386,0.878
+activity_mims_mean,1387,0.909
+wake_wear_min_mean,1387,0.913
+nonwear_fraction_mean,1387,0.928
+valid_day_count,1387,0.987

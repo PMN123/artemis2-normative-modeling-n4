@@ -1,0 +1,58 @@
+# Data manifest for the Artemis II proxy-data methodology demo (v2).
+# All data shipped here are public derivatives prepared for a fast, reviewer-safe
+# rerun. No Artemis II mission data are used.
+
+centerpiece_inspiration4:
+  description: >
+    Inspiration4 (the first all-civilian orbital mission, Sept 2021) serum
+    biomarker data. A real n=4 human-spaceflight cohort sampled longitudinally
+    before and after flight - the closest public analog to the Artemis II data
+    shape (four people, hundreds of analytes, repeated pre/post measurements).
+  source:
+    repository: NASA Open Science Data Repository (OSDR)
+    study: OSD-575 / LSDS-8 (SpaceX Inspiration4 biospecimen analyses)
+    url: https://osdr.nasa.gov/bio/repo/data/studies/OSD-575
+    access: public
+  subjects: [C001, C002, C003, C004]
+  timepoints: [L-92, L-44, L-3, R+1, R+45, R+82, R+194]   # mission-day relative
+  files:
+    - path: data/i4/CMP.csv
+      panel: Comprehensive Metabolic Panel
+      analytes: ~19
+    - path: data/i4/immune_eve.csv
+      panel: Multiplex serum immune (Eve Technologies)
+      analytes: ~71
+    - path: data/i4/cardio_eve.csv
+      panel: Multiplex serum cardiovascular (Eve Technologies)
+      analytes: ~9
+    - path: data/i4/immune_alamar_long.csv
+      panel: NULISA immuno-proteomic (Alamar), tidy long form
+      analytes: 203
+  total_analytes_used: ~302
+
+reference_nhanes:
+  description: >
+    NHANES 2011-2014 wrist-actigraphy and health files, pre-filtered upstream to
+    an astronaut-like cohort (active, mostly healthy, non-smoking adults) and
+    reduced to compact processed tables. Used to learn a covariate-adjusted
+    normative predictive distribution (the transfer/reference half).
+  source:
+    repository: US CDC / National Center for Health Statistics - NHANES
+    cycles: ["2011-2012 (G)", "2013-2014 (H)"]
+    url: https://wwwn.cdc.gov/nchs/nhanes/
+    access: public
+  files:
+    - path: data/processed/nhanes_reference_features.csv
+      rows: ~2778
+      note: one row per participant; demographics, body measures, BP, CBC, sleep, actigraphy features
+    - path: data/processed/nhanes_day_series.csv
+      note: per-participant per-day actigraphy series used for feature construction
+    - path: data/processed/crew_analog_map.csv
+      note: four held-out NHANES participants used as crew analogs
+  covariates: [age, female, bmi]
+  outcomes_modeled: 14   # cardiometabolic, immune/hematology, sleep, activity/circadian, QC
+
+notes:
+  - The .xlsx mirror of the Alamar panel is not required at runtime; the demo
+    reads the tidy CSV (immune_alamar_long.csv).
+  - Deterministic seed 426 is used for the NHANES calibration split.

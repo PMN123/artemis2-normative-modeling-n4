@@ -1,0 +1,5 @@
+crew_id,seqn,age,sex,bmi,valid_day_count,activity_mims_mean,selection_note
+CrewAnalog-1,75097,44.0,female,23.5,7,12348.182428571428,Held out from the astronaut-like NHANES reference cohort.
+CrewAnalog-2,71536,44.0,female,24.2,7,14241.421714285714,Held out from the astronaut-like NHANES reference cohort.
+CrewAnalog-3,68827,43.0,male,24.6,7,16373.199999999999,Held out from the astronaut-like NHANES reference cohort.
+CrewAnalog-4,65553,42.0,female,23.7,7,18646.85257142857,Held out from the astronaut-like NHANES reference cohort.

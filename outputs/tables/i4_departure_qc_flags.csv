@@ -1,0 +1,6 @@
+block,n_features,postflight_day_vs_departure_spearman,peak_postflight_day,monotone_drift_suspected,note
+CMP,19,0.0,45,False,Acute-then-stabilizing profile consistent with a biological response.
+Cardio-Eve,9,0.39999999999999997,194,False,Acute-then-stabilizing profile consistent with a biological response.
+Immune-Alamar,203,0.39999999999999997,45,False,Acute-then-stabilizing profile consistent with a biological response.
+Immune-Eve,71,0.0,45,False,Acute-then-stabilizing profile consistent with a biological response.
+Combined (all panels),302,0.39999999999999997,45,False,Acute-then-stabilizing profile consistent with a biological response.

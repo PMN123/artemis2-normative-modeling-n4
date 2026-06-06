@@ -1,0 +1,10 @@
+feature,panel,analyte,full_mean_log2fc,loso_retained_in_topk,loso_min_abs_log2fc,direction_stable
+Immune-Eve | il_20,Immune-Eve,il_20,-2.2114296145635968,3/4,0.09550023997220691,True
+Immune-Alamar | CCL5,Immune-Alamar,CCL5,-1.4332046439621502,4/4,1.1468909412521668,True
+Immune-Alamar | S100A9,Immune-Alamar,S100A9,-1.0161380477234996,4/4,0.8556988585608991,True
+Immune-Alamar | S100A12,Immune-Alamar,S100A12,-0.9725608383590996,4/4,0.8678001177668323,True
+Immune-Eve | il_6,Immune-Eve,il_6,0.9502536789595333,3/4,0.76395167973158,True
+Immune-Alamar | CXCL8,Immune-Alamar,CXCL8,-0.9196395383033877,1/4,0.7638736033369836,True
+Immune-Eve | rantes,Immune-Eve,rantes,-0.7930669820321012,3/4,0.5181814062716464,False
+Immune-Eve | mcp_1,Immune-Eve,mcp_1,0.7695413752456055,1/4,0.5251033835146858,True
+Cardio-Eve | haptoglobin,Cardio-Eve,haptoglobin,-0.7491753123843328,3/4,0.16701381846664157,True
